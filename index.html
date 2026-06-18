@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PotFolio</title>
+  <link href="./src/disc/output.css" rel="stylesheet">
+  <style>
+    html, body {
+      scroll-behavior: smooth;
+    }
+    body {
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+      background-color: #0f172a;
+      background-image: linear-gradient(rgba(15,23,42,0.7), rgba(15,23,42,0.7));
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: url('./images/cyber-security-expert-working-with-technology-neon-lights.jpg') center/cover fixed no-repeat;
+      background-position: center var(--bg-pos, 50%);
+      opacity: 0.95;
+      transform: translateZ(0);
+      will-change: transform;
+      pointer-events: none;
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    summary::marker {
+      display: none;
+    }
+  </style>
+
+</head>
+<body class="bg-cover bg-center bg-no-repeat bg-scroll">
+  <!-- nav start -->
+  <nav class="fixed top-4 left-1/2 z-50 w-full -translate-x-1/2 rounded-2xl bg-slate-900/95 px-4 py-4 shadow-2xl shadow-black/30 backdrop-blur-sm md:px-8 md:py-5">
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-center gap-4 shrink-0">
+        <img src="./images/WhatsApp Image 2026-06-04 at 7.35.22 AM (2).jpeg" alt="OMAR logo" class="h-12 w-12 rounded-full object-cover border border-gray-700">
+        <span class="text-lg font-semibold text-white">OMAR</span>
+      </div>
+      <div class="w-full md:w-auto">
+        <details class="md:hidden rounded-3xl bg-slate-900/90 p-3 text-white">
+          <summary class="nav-summary flex items-center justify-between rounded-full bg-gray-800 px-4 py-3 font-medium text-white cursor-pointer">
+            Menu
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 6h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 18h16"></path>
+            </svg>
+          </summary>
+          <div class="mt-3 grid gap-3">
+            <a href="#home" class="block rounded-full bg-gray-800 px-4 py-3 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Home</a>
+            <a href="#about" class="block rounded-full bg-gray-800 px-4 py-3 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">About</a>
+            <a href="#services" class="block rounded-full bg-gray-800 px-4 py-3 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Services</a>
+            <a href="#projects" class="block rounded-full bg-gray-800 px-4 py-3 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Projects</a>
+            <a href="#contact" class="block rounded-full bg-gray-800 px-4 py-3 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Contact us</a>
+          </div>
+        </details>
+        <div class="hidden flex-wrap items-center justify-center gap-3 md:flex">
+          <a href="#home" class="rounded-full bg-gray-800 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Home</a>
+          <a href="#about" class="rounded-full bg-gray-800 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">About</a>
+          <a href="#services" class="rounded-full bg-gray-800 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Services</a>
+          <a href="#projects" class="rounded-full bg-gray-800 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Projects</a>
+          <a href="#contact" class="rounded-full bg-gray-800 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-gray-700">Contact us</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+  <!-- Home start -->
+  <section id="home" class="relative min-h-screen pt-24 bg-slate-950/50 backdrop-blur-sm flex items-center justify-center" style="background-image: url('./images/beautiful-office-space-cartoon-style (1).jpg'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-slate-950/70"></div>
+    <div class="relative z-10 container mx-auto px-4">
+      <div class="flex flex-col-reverse items-center justify-center gap-10 md:flex-row md:items-center md:justify-center">
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <p class="text-lg text-gray-200 mb-3">Hello, I'm</p>
+          <h1 class="text-5xl font-extrabold text-white sm:text-6xl">Omar Helmy</h1>
+          <p class="mt-4 text-2xl font-medium text-gray-200">Front-end Developer</p>
+          <p class="mt-6 max-w-xl text-gray-300">I build modern, responsive user interfaces with clean code and attention to detail.</p>
+          <a href="#contact" class="inline-block mt-8 rounded-full bg-gray-800 px-8 py-4 text-sm font-semibold text-white transition duration-300 hover:bg-gray-700">Contact Me</a>
+        </div>
+        <div class="w-full md:w-1/2">
+          <div class="mx-auto max-w-md overflow-hidden rounded-4xl border border-white/10 bg-white/10 p-3 shadow-2xl shadow-black/20 backdrop-blur-xl">
+            <img src="./images/WhatsApp Image 2026-06-04 at 7.35.22 AM (3).jpeg" alt="Omar Helmy" class="h-full w-full rounded-[1.75rem] object-cover transition-transform duration-500 ease-in-out transform motion-safe:transform-gpu hover:scale-105">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Home end -->
+  <!-- about start -->
+  <section id="about" class="relative min-h-screen py-24 bg-slate-950/50 backdrop-blur-sm flex items-center justify-center">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col items-center justify-center gap-12 md:flex-row md:items-center md:justify-center">
+        <!-- Left side - Image -->
+        <div class="w-full md:w-1/2">
+          <div class="mx-auto max-w-md overflow-hidden rounded-4xl border border-white/10 bg-white/10 p-3 shadow-2xl shadow-black/20 backdrop-blur-xl">
+            <img src="./images/beautiful-office-space-cartoon-style.jpg" alt="Omar Helmy" class="h-full w-full rounded-[1.75rem] object-cover transition-transform duration-500 ease-in-out transform motion-safe:transform-gpu hover:scale-105">
+          </div>
+        </div>
+        <!-- Right side - About info -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <h2 class="text-5xl font-extrabold text-white sm:text-6xl mb-6">About Me</h2>
+          <p class="text-gray-300 mb-6 leading-relaxed">I'm a passionate front-end developer with a keen eye for design and a commitment to building seamless user experiences. With expertise in modern web technologies, I create responsive and interactive applications that bring ideas to life.</p>
+          
+          <div class="mb-8">
+            <h3 class="text-2xl font-semibold text-white mb-4">Skills</h3>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">HTML & CSS</div>
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">JavaScript</div>
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">React</div>
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">Tailwind CSS</div>
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">Responsive Design</div>
+              <div class="rounded-lg bg-gray-800/50 px-4 py-3 text-gray-200 hover:bg-gray-800 transition duration-300">Web Performance</div>
+            </div>
+          </div>
+          
+          <a href="#" class="inline-block rounded-full bg-gray-800 px-8 py-4 text-sm font-semibold text-white transition duration-300 hover:bg-gray-700">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- about end -->
+  <!-- services start -->
+  <section id="services" class="relative py-24 bg-slate-950/50 backdrop-blur-sm">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-extrabold text-white sm:text-6xl">Services</h2>
+        <p class="mt-4 max-w-2xl mx-auto text-gray-300">Modern front-end services crafted for responsive, polished experiences.</p>
+      </div>
+      <div class="grid gap-8 md:grid-cols-3">
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20 backdrop-blur-xl transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/3d-view-personal-computer-with-vegetation.jpg" alt="UI/UX Design" class="h-72 w-full rounded-3xl object-cover object-center transition duration-500 hover:scale-105">
+          <div class="mt-6">
+            <div class="mb-4 flex items-center gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-cyan-500 text-white shadow-lg shadow-cyan-500/20">UI</div>
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Service</p>
+                <h3 class="text-2xl font-semibold text-white">UI/UX Design</h3>
+              </div>
+            </div>
+            <p class="text-gray-300">Craft intuitive layouts, polished interfaces, and clean visual systems for web applications.</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20 backdrop-blur-xl transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/laptop-half-closed-dark-with-colourful-glow-glasses-paper-cup.jpg" alt="Front-end Development" class="h-72 w-full rounded-3xl object-cover object-center transition duration-500 hover:scale-105">
+          <div class="mt-6">
+            <div class="mb-4 flex items-center gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-violet-500 text-white shadow-lg shadow-violet-500/20">DEV</div>
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-violet-300">Service</p>
+                <h3 class="text-2xl font-semibold text-white">Front-end Development</h3>
+              </div>
+            </div>
+            <p class="text-gray-300">Build responsive, accessible interfaces using modern HTML, CSS, and JavaScript workflows.</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20 backdrop-blur-xl transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/html-css-collage-concept.jpg" alt="Performance Optimization" class="h-72 w-full rounded-3xl object-cover object-center transition duration-500 hover:scale-105">
+          <div class="mt-6">
+            <div class="mb-4 flex items-center gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-500/20">OPT</div>
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Service</p>
+                <h3 class="text-2xl font-semibold text-white">Performance Optimization</h3>
+              </div>
+            </div>
+            <p class="text-gray-300">Optimize load speed, interactions, and performance for a seamless user experience.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- services end -->
+  <!-- projects start -->
+  <section id="projects" class="relative py-24 bg-slate-950/50 backdrop-blur-sm">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-extrabold text-white sm:text-6xl">Projects</h2>
+        <p class="mt-4 max-w-2xl mx-auto text-gray-300">Selected projects showcasing clean interfaces, thoughtful design, and responsive layouts.</p>
+      </div>
+      <div class="grid gap-8 md:grid-cols-3">
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/minimalist-black-workspace-setup-with-monitor-keyboard-mouse-plant.jpg" alt="E-commerce Project" class="h-72 w-full object-cover object-center transition duration-500 hover:scale-105">
+          <div class="p-6">
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Project 01</p>
+            <h3 class="mt-3 text-2xl font-semibold text-white">E-commerce</h3>
+            <p class="mt-4 text-gray-300">A polished online store interface with responsive product cards and smooth interactions.</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/3d-view-personal-computer-with-vegetation (1).jpg" alt="Dashboard Project" class="h-72 w-full object-cover object-center transition duration-500 hover:scale-105">
+          <div class="p-6">
+            <p class="text-sm uppercase tracking-[0.3em] text-violet-300">Project 02</p>
+            <h3 class="mt-3 text-2xl font-semibold text-white">Dashboard</h3>
+            <p class="mt-4 text-gray-300">A sleek analytics dashboard layout with cards, charts, and responsive data panels.</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-4xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <img src="./images/glasses-near-laptop-reflect-light-from-screen-dark-copy-space.jpg" alt="Booking System Project" class="h-72 w-full object-cover object-center transition duration-500 hover:scale-105">
+          <div class="p-6">
+            <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Project 03</p>
+            <h3 class="mt-3 text-2xl font-semibold text-white">Booking System</h3>
+            <p class="mt-4 text-gray-300">A modern booking system interface with calendar and scheduling components.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- projects end -->
+  <!-- contact start -->
+  <section id="contact" class="relative py-24 bg-slate-950/50 backdrop-blur-sm">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-extrabold text-white sm:text-6xl">Contact Us</h2>
+        <p class="mt-4 max-w-2xl mx-auto text-gray-300">Reach out for collaborations, project inquiries, or just to say hi.</p>
+      </div>
+      <div class="mx-auto flex max-w-3xl flex-col items-center justify-center gap-8 rounded-4xl border border-white/10 bg-white/5 p-8 shadow-2xl shadow-black/20 backdrop-blur-xl transition duration-500 hover:-translate-y-1">
+        <p class="text-center text-lg text-gray-300">Send a message via email or WhatsApp. I usually reply quickly and would love to hear from you.</p>
+        <div class="grid w-full gap-6 sm:grid-cols-2">
+          <a href="mailto:routeomar781@gmail.com" class="group flex flex-col items-center justify-center rounded-[1.75rem] border border-white/10 bg-slate-900/80 p-8 text-center text-white transition duration-300 hover:-translate-y-1 hover:bg-cyan-500/20 hover:text-white">
+            <div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-red-500 text-2xl shadow-lg shadow-red-500/20">@</div>
+            <h3 class="text-xl font-semibold">Gmail</h3>
+            <p class="mt-3 text-sm text-gray-300">routeomar781@gmail.com</p>
+          </a>
+          <a href="https://wa.me/20101012860" target="_blank" rel="noreferrer noopener" class="group flex flex-col items-center justify-center rounded-[1.75rem] border border-white/10 bg-slate-900/80 p-8 text-center text-white transition duration-300 hover:-translate-y-1 hover:bg-emerald-500/20 hover:text-white">
+            <div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500 text-2xl shadow-lg shadow-emerald-500/20">W</div>
+            <h3 class="text-xl font-semibold">WhatsApp</h3>
+            <p class="mt-3 text-sm text-gray-300">+20 101012860</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- contact end -->
+  <!-- footer start -->
+  <footer class="relative py-8 bg-slate-900/80 backdrop-blur-sm text-center text-gray-400">
+    <p>&copy; 2026 Omar Helmy. All rights reserved.</p>
+  </footer>
+  <!-- footer end -->
+  <script>
+    const root = document.documentElement;
+    const updateBackgroundPosition = () => {
+      root.style.setProperty('--bg-pos', `calc(50% + ${window.scrollY * 0.25}px)`);
+    };
+    window.addEventListener('scroll', updateBackgroundPosition, { passive: true });
+    updateBackgroundPosition();
+  </script>
+</body>
+</html>
+
